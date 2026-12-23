@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brand Health Tracking &amp; Satisfaction Study – Oman (2026) | Salalah</title>
+  <meta name="description" content="SIMPA Marketing Research retail fuel station brand health tracking and satisfaction study for drivers in Salalah, Oman (2026)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3f6fa;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --ink: #0f172a;
+      --ink-muted: #475569;
+      --ink-soft: #64748b;
+      --border: #cbd5e1;
+      --border-light: #e2e8f0;
+      --primary: #0b4f8c;
+      --primary-dark: #083b69;
+      --primary-soft: #e0effc;
+      --accent: #0f766e;
+      --warn-bg: #fef3c7;
+      --warn-border: #f59e0b;
+      --warn-ink: #92400e;
+      --err-bg: #fee2e2;
+      --err-border: #ef4444;
+      --err-ink: #991b1b;
+      --ok-bg: #dcfce7;
+      --ok-ink: #166534;
+      --radius: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 48px;
+    }
+
+    /* Sticky progress bar */
+    .progress-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-light);
+      padding: 10px 16px;
+    }
+
+    .progress-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .progress-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--primary);
+      white-space: nowrap;
+    }
+
+    .progress-track {
+      flex: 1;
+      height: 8px;
+      background: var(--border-light);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 20px auto 0;
+      padding: 0 14px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 22px 20px;
+      margin-bottom: 18px;
+      transition: opacity 0.2s ease;
+    }
+
+    .card.disabled-section {
+      opacity: 0.45;
+      pointer-events: none;
+    }
+
+    .hero-card {
+      border-top: 5px solid var(--primary);
+    }
+
+    .study-badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 1.38rem;
+      line-height: 1.3;
+      margin: 0 0 12px;
+      color: var(--ink);
+    }
+
+    .intro-text {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      margin: 0 0 10px;
+    }
+
+    .eligibility-box {
+      background: var(--surface-alt);
+      border-left: 4px solid var(--primary);
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-top: 14px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(90deg, #334155, #475569);
+      color: #ffffff;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      margin: -6px -4px 18px;
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .q-block {
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .q-block:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .q-title {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin: 0 0 10px;
+    }
+
+    .q-code {
+      color: var(--primary);
+      font-weight: 700;
+      margin-right: 4px;
+    }
+
+    .q-note {
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+      margin: -4px 0 10px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+      .card {
+        padding: 18px 14px;
+      }
+    }
+
+    label.field-label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-bottom: 5px;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    input[type="date"],
+    input[type="number"],
+    textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--ink);
+      background: #ffffff;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(11, 79, 140, 0.14);
+    }
+
+    input[readonly] {
+      background: var(--surface-alt);
+      color: var(--ink-muted);
+    }
+
+    /* Touch-friendly radio & checkbox options */
+    .option-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .option-item {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 11px 13px;
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      background: var(--surface-alt);
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+      font-size: 0.92rem;
+      min-height: 46px;
+    }
+
+    .option-item:hover {
+      border-color: var(--primary);
+      background: #f0f7ff;
+    }
+
+    .option-item input[type="radio"],
+    .option-item input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+      margin: 0;
+      cursor: pointer;
+    }
+
+    .option-item .opt-num {
+      font-weight: 700;
+      color: var(--ink-soft);
+      min-width: 18px;
+      font-size: 0.85rem;
+    }
+
+    .option-item .opt-tag {
+      margin-left: auto;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+
+    .tag-continue {
+      background: var(--ok-bg);
+      color: var(--ok-ink);
+    }
+
+    .tag-terminate {
+      background: var(--err-bg);
+      color: var(--err-ink);
+    }
+
+    /* Group subheaders inside C2 */
+    .c2-group-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--primary);
+      margin: 14px 0 6px;
+    }
+
+    /* Responsive matrix tables */
+    .table-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+    }
+
+    table.matrix {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 480px;
+      font-size: 0.86rem;
+    }
+
+    table.matrix th,
+    table.matrix td {
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border-light);
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    table.matrix th {
+      background: var(--surface-alt);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    table.matrix th:first-child,
+    table.matrix td:first-child {
+      text-align: left;
+      padding-left: 12px;
+      font-weight: 500;
+    }
+
+    table.matrix tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.matrix input[type="radio"],
+    table.matrix input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    /* C1 Total indicator */
+    .c1-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 520px) {
+      .c1-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .c1-total-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .c1-valid {
+      background: var(--ok-bg);
+      color: var(--ok-ink);
+    }
+
+    .c1-invalid {
+      background: var(--warn-bg);
+      color: var(--warn-ink);
+    }
+
+    /* Alerts & Conditional Banners */
+    .alert {
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      margin-top: 12px;
+      display: none;
+    }
+
+    .alert.show {
+      display: block;
+    }
+
+    .alert-error {
+      background: var(--err-bg);
+      border: 1px solid var(--err-border);
+      color: var(--err-ink);
+    }
+
+    .alert-warn {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-ink);
+    }
+
+    .conditional-box {
+      display: none;
+      margin-top: 14px;
+      padding: 14px;
+      background: #f8fafc;
+      border: 1.5px dashed var(--primary);
+      border-radius: var(--radius-sm);
+    }
+
+    .conditional-box.show {
+      display: block;
+    }
+
+    /* Submit & Result Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+      transition: transform 0.1s ease, background 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.99);
+    }
+
+    .btn-primary {
+      width: 100%;
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-whatsapp {
+      background: #16a34a;
+      color: #ffffff;
+    }
+
+    .btn-whatsapp:hover {
+      background: #15803d;
+    }
+
+    .btn-secondary {
+      background: #e2e8f0;
+      color: var(--ink);
+    }
+
+    .btn-secondary:hover {
+      background: #cbd5e1;
+    }
+
+    .actions-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    #completionView {
+      display: none;
+    }
+
+    #completionView.show {
+      display: block;
+    }
+
+    .summary-pre {
+      background: var(--surface-alt);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      white-space: pre-wrap;
+      max-height: 260px;
+      overflow-y: auto;
+      color: var(--ink-muted);
+      margin-top: 12px;
+    }
+
+    .nps-select {
+      width: 100%;
+      padding: 9px 10px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      background: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-wrap">
+    <div class="progress-inner">
+      <span class="progress-label" id="progressText">0% Completed</span>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <form id="surveyForm" novalidate>
+      <!-- HEADER & INTRO -->
+      <section class="card hero-card">
+        <span class="study-badge">SIMPA Marketing Research • Oman (2026)</span>
+        <h1>BRAND HEALTH TRACKING &amp; SATISFACTION STUDY – OMAN (2026)</h1>
+        <p class="intro-text">
+          Hello / Good Morning / Afternoon / Evening. My name is <strong>Wadah Siralkhatim</strong> and I work for
+          <strong>SIMPA Marketing Research</strong>, an Omani and independent market research consultancy based in Muscat Oman since 1996.
+          We are currently conducting a brand health tracking and satisfaction study for fuel stations in Oman.
+        </p>
+        <p class="intro-text">
+          The purpose of this study is to understand attitudes, behavior, preferences, and satisfaction towards retail fuel brands in Oman.
+          Your honest and sincere answers will be useful for us to provide you with better products and services in the future. We would be
+          grateful if you could spend about 5–10 minutes of your time with us. May I reassure you that this is a genuine piece of market research,
+          I am not trying to sell you anything and the information will be used for aggregate analysis purposes only. To comply with data privacy
+          laws, we do not need your personal information for this research.
+        </p>
+        <p class="intro-text">Thank you very much for taking the time to complete the survey. <strong>SIMPA MARKETING RESEARCH</strong></p>
+
+        <div class="eligibility-box">
+          The respondent to the survey must be at least eighteen years old, possess a valid driver's licence issued in Oman, and drive their own vehicle.
+        </div>
+      </section>
+
+      <!-- RESPONDENT DETAILS -->
+      <section class="card">
+        <div class="section-header">RESPONDENT DETAILS (TO BE FILLED BY INTERVIEWER / RESPONDENT)</div>
+        <div class="grid-2">
+          <div>
+            <label class="field-label" for="respName">Respondent Name *</label>
+            <input type="text" id="respName" name="respName" placeholder="Full name" required />
+          </div>
+          <div>
+            <label class="field-label" for="respPhone">Respondent Telephone No *</label>
+            <input type="tel" id="respPhone" name="respPhone" placeholder="e.g. 9XXXXXXX" required />
+          </div>
+          <div>
+            <label class="field-label" for="respPlace">Place of Interview *</label>
+            <input type="text" id="respPlace" name="respPlace" value="Salalah" required />
+          </div>
+          <div>
+            <label class="field-label" for="respDate">Date of Interview *</label>
+            <input type="date" id="respDate" name="respDate" required />
+          </div>
+        </div>
+        <div style="margin-top: 12px;">
+          <label class="field-label" for="interviewerName">Interviewer Name</label>
+          <input type="text" id="interviewerName" name="interviewerName" value="Wadah Siralkhatim" readonly />
+        </div>
+      </section>
+
+      <!-- SECTION S – DEMOGRAPHIC PROFILE -->
+      <section class="card">
+        <div class="section-header">SECTION S – DEMOGRAPHIC PROFILE</div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">S1.</span> Which of the following statements best describes your involvement in choosing a brand of fuel for your most often driven vehicle? *</p>
+          <div class="option-list">
+            <label class="option-item">
+              <input type="radio" name="S1" value="1" required />
+              <span class="opt-num">1</span>
+              <span>I can choose any of the brand or company as I would like</span>
+              <span class="opt-tag tag-continue">Continue</span>
+            </label>
+            <label class="option-item">
+              <input type="radio" name="S1" value="2" />
+              <span class="opt-num">2</span>
+              <span>I have to choose a particular brand or company as I prefer it</span>
+              <span class="opt-tag tag-continue">Continue</span>
+            </label>
+            <label class="option-item">
+              <input type="radio" name="S1" value="3" />
+              <span class="opt-num">3</span>
+              <span>I do not choose as I have fuel card or company card / restrictions</span>
+              <span class="opt-tag tag-terminate">Terminate</span>
+            </label>
+          </div>
+          <div id="terminateBanner" class="alert alert-error">
+            <strong>Survey Terminated (S1 = 3):</strong> Thank you for your time. Because your fuel brand is restricted by a company or fuel card, you do not qualify for the rest of this survey.
+          </div>
+        </div>
+
+        <div id="qualifiedBody">
+          <div class="q-block">
+            <p class="q-title"><span class="q-code">S2.</span> Record Region of Oman *</p>
+            <div class="option-list">
+              <label class="option-item"><input type="radio" name="S2" value="1" required /><span class="opt-num">1</span><span>Muscat</span></label>
+              <label class="option-item"><input type="radio" name="S2" value="2" /><span class="opt-num">2</span><span>Batinah</span></label>
+              <label class="option-item"><input type="radio" name="S2" value="3" /><span class="opt-num">3</span><span>Dakhliyah</span></label>
+              <label class="option-item"><input type="radio" name="S2" value="4" /><span class="opt-num">4</span><span>Dhahirah &amp; Buraimi</span></label>
+              <label class="option-item"><input type="radio" name="S2" value="5" /><span class="opt-num">5</span><span>Sharqiyah</span></label>
+              <label class="option-item"><input type="radio" name="S2" value="6" checked /><span class="opt-num">6</span><span>Dhofar &amp; Wusta (Salalah)</span></label>
+            </div>
+          </div>
+
+          <div class="q-block">
+            <p class="q-title"><span class="q-code">S3.</span> Can you tell me your age group? *</p>
+            <div class="option-list">
+              <label class="option-item"><input type="radio" name="S3" value="1" required /><span class="opt-num">1</span><span>18–24 years</span></label>
+              <label class="option-item"><input type="radio" name="S3" value="2" /><span class="opt-num">2</span><span>25–34 years</span></label>
+              <label class="option-item"><input type="radio" name="S3" value="3" /><span class="opt-num">3</span><span>35–44 years</span></label>
+              <label class="option-item"><input type="radio" name="S3" value="4" /><span class="opt-num">4</span><span>45–54 years</span></label>
+              <label class="option-item"><input type="radio" name="S3" value="5" /><span class="opt-num">5</span><span>55–64 years</span></label>
+              <label class="option-item"><input type="radio" name="S3" value="6" /><span class="opt-num">6</span><span>65+ years</span></label>
+            </div>
+          </div>
+
+          <div class="q-block">
+            <p class="q-title"><span class="q-code">S4.</span> Record Ethnic Group of the Respondent *</p>
+            <div class="option-list">
+              <label class="option-item"><input type="radio" name="S4" value="1" required /><span class="opt-num">1</span><span>Omani</span></label>
+              <label class="option-item"><input type="radio" name="S4" value="2" /><span class="opt-num">2</span><span>Expatriate</span></label>
+            </div>
+          </div>
+
+          <div class="q-block">
+            <p class="q-title"><span class="q-code">S5.</span> Record Gender of the Respondent *</p>
+            <div class="option-list">
+              <label class="option-item"><input type="radio" name="S5" value="1" required /><span class="opt-num">1</span><span>Male</span></label>
+              <label class="option-item"><input type="radio" name="S5" value="2" /><span class="opt-num">2</span><span>Female</span></label>
+            </div>
+          </div>
+
+          <div class="q-block">
+            <p class="q-title"><span class="q-code">S6.</span> Which of the following categories best describe your average monthly household income? *</p>
+            <div class="option-list">
+              <label class="option-item"><input type="radio" name="S6" value="1" required /><span class="opt-num">1</span><span>Less than 500 OMR</span></label>
+              <label class="option-item"><input type="radio" name="S6" value="2" /><span class="opt-num">2</span><span>OMR 500 – 1000</span></label>
+              <label class="option-item"><input type="radio" name="S6" value="3" /><span class="opt-num">3</span><span>OMR 1001 – 2000</span></label>
+              <label class="option-item"><input type="radio" name="S6" value="4" /><span class="opt-num">4</span><span>OMR 2001+</span></label>
+            </div>
+          </div>
+      </section>
+
+      <!-- SECTION A – FUEL, GRADE USAGE & DRIVING HABITS -->
+      <section class="card survey-section">
+        <div class="section-header">SECTION A – FUEL, GRADE USAGE &amp; DRIVING HABITS</div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">A1.</span> What type of fuel do you use most often in this vehicle? *</p>
+          <div class="option-list">
+            <label class="option-item"><input type="radio" name="A1" value="1" required /><span class="opt-num">1</span><span>Petrol</span></label>
+            <label class="option-item"><input type="radio" name="A1" value="2" /><span class="opt-num">2</span><span>Diesel (AGO)</span></label>
+          </div>
+
+          <div id="a2Box" class="conditional-box">
+            <p class="q-title"><span class="q-code">A2.</span> What kind (grade) of petrol do you use most often? *</p>
+            <div class="option-list">
+              <label class="option-item"><input type="radio" name="A2" value="1" /><span class="opt-num">1</span><span>M91 (Regular)</span></label>
+              <label class="option-item"><input type="radio" name="A2" value="2" /><span class="opt-num">2</span><span>M95 (Super)</span></label>
+              <label class="option-item"><input type="radio" name="A2" value="3" /><span class="opt-num">3</span><span>Ultimax 98</span></label>
+              <label class="option-item"><input type="radio" name="A2" value="4" /><span class="opt-num">4</span><span>V-Power</span></label>
+              <label class="option-item"><input type="radio" name="A2" value="5" /><span class="opt-num">5</span><span>Power Plus 98</span></label>
+              <label class="option-item"><input type="radio" name="A2" value="6" /><span class="opt-num">6</span><span>Vita Plus</span></label>
+              <label class="option-item"><input type="radio" name="A2" value="7" /><span class="opt-num">7</span><span>Fuel Save 91</span></label>
+              <label class="option-item"><input type="radio" name="A2" value="8" /><span class="opt-num">8</span><span>V Power Racing 98</span></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">A3.</span> How many kilometers do you drive your vehicle in a typical year? *</p>
+          <div class="option-list">
+            <label class="option-item"><input type="radio" name="A3" value="1" required /><span class="opt-num">1</span><span>Upto 10,000 km a year</span></label>
+            <label class="option-item"><input type="radio" name="A3" value="2" /><span class="opt-num">2</span><span>10,001 – 20,000 km a year</span></label>
+            <label class="option-item"><input type="radio" name="A3" value="3" /><span class="opt-num">3</span><span>20,001 – 30,000 km a year</span></label>
+            <label class="option-item"><input type="radio" name="A3" value="4" /><span class="opt-num">4</span><span>30,001 – 40,000 km a year</span></label>
+            <label class="option-item"><input type="radio" name="A3" value="5" /><span class="opt-num">5</span><span>40,001 – 50,000 km a year</span></label>
+            <label class="option-item"><input type="radio" name="A3" value="6" /><span class="opt-num">6</span><span>50,000+ km a year</span></label>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION B – AWARENESS, PREFERRED BRAND & QUALITY FUEL -->
+      <section class="card survey-section">
+        <div class="section-header">SECTION B – AWARENESS, PREFERRED BRAND &amp; QUALITY FUEL</div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">B1.</span> Thinking about all the places you can buy fuel, which companies or brands can you think of? (Unaided Brand Recall)</p>
+          <div class="grid-2">
+            <div><label class="field-label" for="B1_1">First Name Mentioned *</label><input type="text" id="B1_1" name="B1_1" placeholder="e.g. Al Maha / Omanoil / Shell" required /></div>
+            <div><label class="field-label" for="B1_2">2nd Mentioned</label><input type="text" id="B1_2" name="B1_2" /></div>
+            <div><label class="field-label" for="B1_3">3rd Mentioned</label><input type="text" id="B1_3" name="B1_3" /></div>
+            <div><label class="field-label" for="B1_4">4th Mentioned</label><input type="text" id="B1_4" name="B1_4" /></div>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">B2.</span> Which companies that sell fuel have you seen or heard of in the media recently (TV, radio, newspaper, billboards, social media, etc.)?</p>
+          <div class="grid-2">
+            <div><label class="field-label" for="B2_1">First Mentioned Name</label><input type="text" id="B2_1" name="B2_1" placeholder="Brand name or None recalled" /></div>
+            <div><label class="field-label" for="B2_2">2nd Mentioned</label><input type="text" id="B2_2" name="B2_2" /></div>
+            <div><label class="field-label" for="B2_3">3rd Mentioned</label><input type="text" id="B2_3" name="B2_3" /></div>
+            <div><label class="field-label" for="B2_4">4th Mentioned</label><input type="text" id="B2_4" name="B2_4" /></div>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">B3.</span> Which brand would you associate with each of the following sentences? *</p>
+          <div class="table-scroll">
+            <table class="matrix">
+              <thead>
+                <tr>
+                  <th>Statement</th>
+                  <th>Al Maha (1)</th>
+                  <th>Omanoil (2)</th>
+                  <th>Shell (3)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>“With You Everywhere”</td>
+                  <td><input type="radio" name="B3_1" value="1" required /></td>
+                  <td><input type="radio" name="B3_1" value="2" /></td>
+                  <td><input type="radio" name="B3_1" value="3" /></td>
+                </tr>
+                <tr>
+                  <td>“You Trust, We Care”</td>
+                  <td><input type="radio" name="B3_2" value="1" required /></td>
+                  <td><input type="radio" name="B3_2" value="2" /></td>
+                  <td><input type="radio" name="B3_2" value="3" /></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">B4.</span> Which ONE fuel station brand do you use the most or prefer for refueling purposes? *</p>
+          <div class="option-list">
+            <label class="option-item"><input type="radio" name="B4" value="1" required /><span class="opt-num">1</span><span>Al Maha</span></label>
+            <label class="option-item"><input type="radio" name="B4" value="2" /><span class="opt-num">2</span><span>Omanoil</span></label>
+            <label class="option-item"><input type="radio" name="B4" value="3" /><span class="opt-num">3</span><span>Shell</span></label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">B5.</span> Could you tell me the first word or phrase that comes to mind when you hear about your most often used or preferred brand? *</p>
+          <input type="text" name="B5" id="B5" placeholder="First word or phrase" required />
+        </div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">B6.</span> Could you tell me the single most important reason why you use or buy fuel from your most often used or preferred brand (B4)? *</p>
+          <input type="text" name="B6" id="B6" placeholder="Single most important reason" required />
+        </div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">B7.</span> Assume that all of the fuel stations are conveniently located near your house or office (same distance apart). Which ONE would you use the most frequently? *</p>
+          <div class="option-list">
+            <label class="option-item"><input type="radio" name="B7" value="1" required /><span class="opt-num">1</span><span>Al Maha</span></label>
+            <label class="option-item"><input type="radio" name="B7" value="2" /><span class="opt-num">2</span><span>Omanoil</span></label>
+            <label class="option-item"><input type="radio" name="B7" value="3" /><span class="opt-num">3</span><span>Shell</span></label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">B8.</span> Do fuel company promotions influence you to purchase fuel from that brand? *</p>
+          <div class="option-list">
+            <label class="option-item"><input type="radio" name="B8" value="1" required /><span class="opt-num">1</span><span>Yes</span></label>
+            <label class="option-item"><input type="radio" name="B8" value="2" /><span class="opt-num">2</span><span>No</span></label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">B9.</span> Which company promotion do you remember? What was it about?</p>
+          <div class="option-list">
+            <div><label class="field-label" for="B9_1">1. Al Maha</label><input type="text" id="B9_1" name="B9_1" placeholder="Promotion details (if any)" /></div>
+            <div><label class="field-label" for="B9_2">2. Omanoil</label><input type="text" id="B9_2" name="B9_2" placeholder="Promotion details (if any)" /></div>
+            <div><label class="field-label" for="B9_3">3. Shell</label><input type="text" id="B9_3" name="B9_3" placeholder="Promotion details (if any)" /></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION C – LAST PURCHASES, AND REASONS TO PURCHASE -->
+      <section class="card survey-section">
+        <div class="section-header">SECTION C – LAST PURCHASES, AND REASONS TO PURCHASE</div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">C1.</span> Thinking about your last five fuel purchases, how many were from each of the following fuel stations? (Total must add up to 5) *</p>
+          <div class="c1-grid">
+            <div>
+              <label class="field-label" for="C1_almaha">Al Maha</label>
+              <input type="number" id="C1_almaha" name="C1_almaha" min="0" max="5" value="0" required />
+            </div>
+            <div>
+              <label class="field-label" for="C1_omanoil">Omanoil</label>
+              <input type="number" id="C1_omanoil" name="C1_omanoil" min="0" max="5" value="0" required />
+            </div>
+            <div>
+              <label class="field-label" for="C1_shell">Shell</label>
+              <input type="number" id="C1_shell" name="C1_shell" min="0" max="5" value="0" required />
+            </div>
+          </div>
+          <span id="c1Badge" class="c1-total-pill c1-invalid">Total: 0 / 5 (must equal 5)</span>
+        </div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">C2.</span> Thinking about the fuel station you use most often or preferred brand (B4), what are your reasons for visiting that station most often? (Select all that apply)</p>
+
+          <div class="c2-group-title">Convenience</div>
+          <div class="option-list">
+            <label class="option-item"><input type="checkbox" name="C2" value="1" /><span class="opt-num">1</span><span>Convenient location (on way to home/work)</span></label>
+            <label class="option-item"><input type="checkbox" name="C2" value="2" /><span class="opt-num">2</span><span>Opportunity to pay the way I want (payment type)</span></label>
+            <label class="option-item"><input type="checkbox" name="C2" value="3" /><span class="opt-num">3</span><span>Speed and ease of service (queuing, refueling, and paying)</span></label>
+            <label class="option-item"><input type="checkbox" name="C2" value="4" /><span class="opt-num">4</span><span>Friendly / helpful staff</span></label>
+            <label class="option-item"><input type="checkbox" name="C2" value="5" /><span class="opt-num">5</span><span>Easy entrance / exit</span></label>
+            <label class="option-item"><input type="checkbox" name="C2" value="6" /><span class="opt-num">6</span><span>Quick Service Restaurants</span></label>
+          </div>
+
+          <div class="c2-group-title">Facilities</div>
+          <div class="option-list">
+            <label class="option-item"><input type="checkbox" name="C2" value="7" /><span class="opt-num">7</span><span>Good car wash</span></label>
+            <label class="option-item"><input type="checkbox" name="C2" value="8" /><span class="opt-num">8</span><span>Additional car services</span></label>
+            <label class="option-item"><input type="checkbox" name="C2" value="9" /><span class="opt-num">9</span><span>ATM / CDM on site</span></label>
+            <label class="option-item"><input type="checkbox" name="C2" value="10" /><span class="opt-num">10</span><span>Lube bay / oil change facility</span></label>
+            <label class="option-item"><input type="checkbox" name="C2" value="11" /><span class="opt-num">11</span><span>Range of products in forecourt shop</span></label>
+            <label class="option-item"><input type="checkbox" name="C2" value="12" /><span class="opt-num">12</span><span>Quality food &amp; beverages in the shop</span></label>
+            <label class="option-item"><input type="checkbox" name="C2" value="13" /><span class="opt-num">13</span><span>Clean toilet</span></label>
+          </div>
+
+          <div class="c2-group-title">Products and Services</div>
+          <div class="option-list">
+            <label class="option-item"><input type="checkbox" name="C2" value="14" /><span class="opt-num">14</span><span>High Quality Fuels</span></label>
+            <label class="option-item"><input type="checkbox" name="C2" value="15" /><span class="opt-num">15</span><span>Attractive promotions</span></label>
+            <label class="option-item"><input type="checkbox" name="C2" value="16" /><span class="opt-num">16</span><span>Good loyalty / reward program</span></label>
+            <label class="option-item"><input type="checkbox" name="C2" value="17" /><span class="opt-num">17</span><span>Company reputation</span></label>
+            <label class="option-item"><input type="checkbox" name="C2" value="18" /><span class="opt-num">18</span><span>I like the brand</span></label>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION D – PURCHASE BEHAVIOURS AND ATTITUDES -->
+      <section class="card survey-section">
+        <div class="section-header">SECTION D – PURCHASE BEHAVIOURS AND ATTITUDES</div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">D1.</span> In general, how often do you do each of the following activities at a fuel station? *</p>
+          <div class="table-scroll">
+            <table class="matrix">
+              <thead>
+                <tr>
+                  <th>Use</th>
+                  <th>Rarely / Never (1)</th>
+                  <th>Occasionally / Sometimes (2)</th>
+                  <th>Regularly (3)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1. Car Wash</td>
+                  <td><input type="radio" name="D1_1" value="1" required /></td>
+                  <td><input type="radio" name="D1_1" value="2" /></td>
+                  <td><input type="radio" name="D1_1" value="3" /></td>
+                </tr>
+                <tr>
+                  <td>2. Forecourt Convenience Store / Grocery</td>
+                  <td><input type="radio" name="D1_2" value="1" required /></td>
+                  <td><input type="radio" name="D1_2" value="2" /></td>
+                  <td><input type="radio" name="D1_2" value="3" /></td>
+                </tr>
+                <tr>
+                  <td>3. Lube change facility</td>
+                  <td><input type="radio" name="D1_3" value="1" required /></td>
+                  <td><input type="radio" name="D1_3" value="2" /></td>
+                  <td><input type="radio" name="D1_3" value="3" /></td>
+                </tr>
+                <tr>
+                  <td>4. Use other shops in Forecourt</td>
+                  <td><input type="radio" name="D1_4" value="1" required /></td>
+                  <td><input type="radio" name="D1_4" value="2" /></td>
+                  <td><input type="radio" name="D1_4" value="3" /></td>
+                </tr>
+                <tr>
+                  <td>5. Quick Service Restaurants</td>
+                  <td><input type="radio" name="D1_5" value="1" required /></td>
+                  <td><input type="radio" name="D1_5" value="2" /></td>
+                  <td><input type="radio" name="D1_5" value="3" /></td>
+                </tr>
+                <tr>
+                  <td>6. ATM / CDM</td>
+                  <td><input type="radio" name="D1_6" value="1" required /></td>
+                  <td><input type="radio" name="D1_6" value="2" /></td>
+                  <td><input type="radio" name="D1_6" value="3" /></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">D2.</span> Where did you check, top up or change the oil in your vehicle most recently? *</p>
+          <div class="option-list">
+            <label class="option-item"><input type="radio" name="D2" value="1" required /><span class="opt-num">1</span><span>Filling station oil change facility</span></label>
+            <label class="option-item"><input type="radio" name="D2" value="2" /><span class="opt-num">2</span><span>Professional service center</span></label>
+            <label class="option-item"><input type="radio" name="D2" value="3" /><span class="opt-num">3</span><span>Independent service center (Garage / Workshop)</span></label>
+            <label class="option-item"><input type="radio" name="D2" value="4" /><span class="opt-num">4</span><span>My car manufacturer's service center</span></label>
+            <label class="option-item"><input type="radio" name="D2" value="5" /><span class="opt-num">5</span><span>Oil Shop in high street</span></label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="grid-2">
+            <div>
+              <p class="q-title"><span class="q-code">D3.</span> Have you heard about <strong>Ampro lubricants</strong>? *</p>
+              <div class="option-list">
+                <label class="option-item"><input type="radio" name="D3" value="1" required /><span class="opt-num">1</span><span>Yes</span></label>
+                <label class="option-item"><input type="radio" name="D3" value="2" /><span class="opt-num">2</span><span>No</span></label>
+              </div>
+            </div>
+            <div>
+              <p class="q-title"><span class="q-code">D4.</span> Have you heard about <strong>Power Plus 98</strong>? *</p>
+              <div class="option-list">
+                <label class="option-item"><input type="radio" name="D4" value="1" required /><span class="opt-num">1</span><span>Yes</span></label>
+                <label class="option-item"><input type="radio" name="D4" value="2" /><span class="opt-num">2</span><span>No</span></label>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top: 14px;">
+            <p class="q-title"><span class="q-code">D5.</span> Have you heard about <strong>VITA PLUS</strong>? *</p>
+            <div class="option-list">
+              <label class="option-item"><input type="radio" name="D5" value="1" required /><span class="opt-num">1</span><span>Yes</span></label>
+              <label class="option-item"><input type="radio" name="D5" value="2" /><span class="opt-num">2</span><span>No</span></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">D6.</span> Which of these Al Maha products have you heard of? (Select all that apply)</p>
+          <div class="option-list">
+            <label class="option-item"><input type="checkbox" name="D6" value="1" /><span class="opt-num">1</span><span>Al Maha Fuely B2B service</span></label>
+            <label class="option-item"><input type="checkbox" name="D6" value="2" /><span class="opt-num">2</span><span>Al Maha Autofill refuelling</span></label>
+            <label class="option-item"><input type="checkbox" name="D6" value="3" /><span class="opt-num">3</span><span>Easy-Go smart tag sticker</span></label>
+            <label class="option-item"><input type="checkbox" name="D6" value="4" /><span class="opt-num">4</span><span>Al Maha Plus app with Rewards</span></label>
+            <label class="option-item"><input type="checkbox" name="D6" value="5" /><span class="opt-num">5</span><span>Al Maha e-Rial</span></label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">D7.</span> Which of these Apps have you <strong>heard of</strong>? (Multiple Answers)</p>
+          <div class="option-list">
+            <label class="option-item"><input type="checkbox" name="D7" value="1" /><span class="opt-num">1</span><span>Al MahaPlus</span></label>
+            <label class="option-item"><input type="checkbox" name="D7" value="2" /><span class="opt-num">2</span><span>Oomco World</span></label>
+            <label class="option-item"><input type="checkbox" name="D7" value="3" /><span class="opt-num">3</span><span>Shell Go +</span></label>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">D8.</span> Which of these apps are you <strong>using now</strong>? (Multiple Answers)</p>
+          <div class="option-list">
+            <label class="option-item"><input type="checkbox" name="D8" value="1" /><span class="opt-num">1</span><span>I use Al Maha Plus</span></label>
+            <label class="option-item"><input type="checkbox" name="D8" value="2" /><span class="opt-num">2</span><span>I use Oomco World</span></label>
+            <label class="option-item"><input type="checkbox" name="D8" value="3" /><span class="opt-num">3</span><span>I use Shell Go +</span></label>
+            <label class="option-item"><input type="checkbox" name="D8" value="4" id="d8None" /><span class="opt-num">4</span><span>None ….. I do not use any App</span></label>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION E – BRAND IMAGE -->
+      <section class="card survey-section">
+        <div class="section-header">SECTION E – BRAND IMAGE</div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">E1.</span> Based on your experiences or perceptions, please indicate which of the following fuel brand companies, if any, you would associate with each statement. (You may mention one or more than one brand, or None)</p>
+          <div class="table-scroll">
+            <table class="matrix">
+              <thead>
+                <tr>
+                  <th>Statement</th>
+                  <th>Al Maha (1)</th>
+                  <th>Shell (2)</th>
+                  <th>Omanoil (3)</th>
+                  <th>None (9)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-e1-row="A">
+                  <td><strong>A.</strong> Good Customer Service</td>
+                  <td><input type="checkbox" name="E1_A" value="1" /></td>
+                  <td><input type="checkbox" name="E1_A" value="2" /></td>
+                  <td><input type="checkbox" name="E1_A" value="3" /></td>
+                  <td><input type="checkbox" name="E1_A" value="9" class="e1-none" /></td>
+                </tr>
+                <tr data-e1-row="B">
+                  <td><strong>B.</strong> Good company reputation</td>
+                  <td><input type="checkbox" name="E1_B" value="1" /></td>
+                  <td><input type="checkbox" name="E1_B" value="2" /></td>
+                  <td><input type="checkbox" name="E1_B" value="3" /></td>
+                  <td><input type="checkbox" name="E1_B" value="9" class="e1-none" /></td>
+                </tr>
+                <tr data-e1-row="C">
+                  <td><strong>C.</strong> Pro-active in addressing changing customer needs</td>
+                  <td><input type="checkbox" name="E1_C" value="1" /></td>
+                  <td><input type="checkbox" name="E1_C" value="2" /></td>
+                  <td><input type="checkbox" name="E1_C" value="3" /></td>
+                  <td><input type="checkbox" name="E1_C" value="9" class="e1-none" /></td>
+                </tr>
+                <tr data-e1-row="D">
+                  <td><strong>D.</strong> High Quality Fuels</td>
+                  <td><input type="checkbox" name="E1_D" value="1" /></td>
+                  <td><input type="checkbox" name="E1_D" value="2" /></td>
+                  <td><input type="checkbox" name="E1_D" value="3" /></td>
+                  <td><input type="checkbox" name="E1_D" value="9" class="e1-none" /></td>
+                </tr>
+                <tr data-e1-row="E">
+                  <td><strong>E.</strong> A leader in Non-fuels (Shops, Carwash, Lube Bays etc.)</td>
+                  <td><input type="checkbox" name="E1_E" value="1" /></td>
+                  <td><input type="checkbox" name="E1_E" value="2" /></td>
+                  <td><input type="checkbox" name="E1_E" value="3" /></td>
+                  <td><input type="checkbox" name="E1_E" value="9" class="e1-none" /></td>
+                </tr>
+                <tr data-e1-row="F">
+                  <td><strong>F.</strong> Friendly &amp; Professional Staff</td>
+                  <td><input type="checkbox" name="E1_F" value="1" /></td>
+                  <td><input type="checkbox" name="E1_F" value="2" /></td>
+                  <td><input type="checkbox" name="E1_F" value="3" /></td>
+                  <td><input type="checkbox" name="E1_F" value="9" class="e1-none" /></td>
+                </tr>
+                <tr data-e1-row="G">
+                  <td><strong>G.</strong> It is an Omani Company</td>
+                  <td><input type="checkbox" name="E1_G" value="1" /></td>
+                  <td><input type="checkbox" name="E1_G" value="2" /></td>
+                  <td><input type="checkbox" name="E1_G" value="3" /></td>
+                  <td><input type="checkbox" name="E1_G" value="9" class="e1-none" /></td>
+                </tr>
+                <tr data-e1-row="H">
+                  <td><strong>H.</strong> They have a Loyalty App which I use</td>
+                  <td><input type="checkbox" name="E1_H" value="1" /></td>
+                  <td><input type="checkbox" name="E1_H" value="2" /></td>
+                  <td><input type="checkbox" name="E1_H" value="3" /></td>
+                  <td><input type="checkbox" name="E1_H" value="9" class="e1-none" /></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION F – SATISFACTION AND NPS -->
+      <section class="card survey-section">
+        <div class="section-header">SECTION F – SATISFACTION AND NPS</div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">F1.</span> Please think about your most recent visits or journeys to the fuel service station that you use most frequently (B4). Rate your satisfaction or dissatisfaction with each attribute on a 5-point scale: *</p>
+          <div class="table-scroll">
+            <table class="matrix">
+              <thead>
+                <tr>
+                  <th>Attribute</th>
+                  <th>Very dissatisfied (1)</th>
+                  <th>Dissatisfied (2)</th>
+                  <th>Neutral (3)</th>
+                  <th>Satisfied (4)</th>
+                  <th>Very Satisfied (5)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1. Customer Service at Station (friendly professional service)</td>
+                  <td><input type="radio" name="F1_1" value="1" required /></td>
+                  <td><input type="radio" name="F1_1" value="2" /></td>
+                  <td><input type="radio" name="F1_1" value="3" /></td>
+                  <td><input type="radio" name="F1_1" value="4" /></td>
+                  <td><input type="radio" name="F1_1" value="5" /></td>
+                </tr>
+                <tr>
+                  <td>2. Quality of Fuel</td>
+                  <td><input type="radio" name="F1_2" value="1" required /></td>
+                  <td><input type="radio" name="F1_2" value="2" /></td>
+                  <td><input type="radio" name="F1_2" value="3" /></td>
+                  <td><input type="radio" name="F1_2" value="4" /></td>
+                  <td><input type="radio" name="F1_2" value="5" /></td>
+                </tr>
+                <tr>
+                  <td>3. Facilities available at Site (toilet / convenience store / shops)</td>
+                  <td><input type="radio" name="F1_3" value="1" required /></td>
+                  <td><input type="radio" name="F1_3" value="2" /></td>
+                  <td><input type="radio" name="F1_3" value="3" /></td>
+                  <td><input type="radio" name="F1_3" value="4" /></td>
+                  <td><input type="radio" name="F1_3" value="5" /></td>
+                </tr>
+                <tr>
+                  <td>4. Promotions and offers</td>
+                  <td><input type="radio" name="F1_4" value="1" required /></td>
+                  <td><input type="radio" name="F1_4" value="2" /></td>
+                  <td><input type="radio" name="F1_4" value="3" /></td>
+                  <td><input type="radio" name="F1_4" value="4" /></td>
+                  <td><input type="radio" name="F1_4" value="5" /></td>
+                </tr>
+                <tr>
+                  <td><strong>5. Overall Satisfaction</strong></td>
+                  <td><input type="radio" name="F1_5" value="1" required /></td>
+                  <td><input type="radio" name="F1_5" value="2" /></td>
+                  <td><input type="radio" name="F1_5" value="3" /></td>
+                  <td><input type="radio" name="F1_5" value="4" /></td>
+                  <td><input type="radio" name="F1_5" value="5" /></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div id="f2Box" class="conditional-box">
+            <label class="field-label" for="F2"><span class="q-code">F2.</span> Why are you dissatisfied or very dissatisfied with your recent visits to your most often used brand (B4)? (PROBE) *</label>
+            <textarea id="F2" name="F2" rows="3" placeholder="Please explain the reason for dissatisfaction..."></textarea>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <p class="q-title"><span class="q-code">F3.</span> How likely are you to recommend each of these fuel stations (Al Maha, Shell, and Omanoil) to your friends and family? (0 = Definitely would not recommend, 10 = Definitely would recommend) *</p>
+          <div class="grid-2" style="grid-template-columns: repeat(3, 1fr);">
+            <div>
+              <label class="field-label" for="F3_almaha">Al Maha</label>
+              <select id="F3_almaha" name="F3_almaha" class="nps-select" required></select>
+            </div>
+            <div>
+              <label class="field-label" for="F3_shell">Shell</label>
+              <select id="F3_shell" name="F3_shell" class="nps-select" required></select>
+            </div>
+            <div>
+              <label class="field-label" for="F3_omanoil">Omanoil</label>
+              <select id="F3_omanoil" name="F3_omanoil" class="nps-select" required></select>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div id="formError" class="alert alert-error"></div>
+
+      <section class="card" id="submitCard">
+        <button type="submit" class="btn btn-primary">Complete &amp; Generate My Survey Response</button>
+      </section>
+        </div> <!-- /qualifiedBody -->
+    </form>
+
+    <!-- COMPLETION VIEW -->
+    <section id="completionView" class="card">
+      <div class="study-badge" style="background: #dcfce7; color: #166534;">Response Ready</div>
+      <h1>Thank You for Completing the Survey!</h1>
+      <p class="intro-text">
+        Your answers have been validated and formatted cleanly. Please tap <strong>Send Answers via WhatsApp</strong> below so the interviewer
+        (<strong>Wadah Siralkhatim</strong>) receives your completed questionnaire immediately.
+      </p>
+      <div class="actions-row">
+        <a id="waShareBtn" class="btn btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Send Answers via WhatsApp</a>
+        <button type="button" id="copyBtn" class="btn btn-secondary">Copy Response Summary</button>
+        <button type="button" id="downloadJsonBtn" class="btn btn-secondary">Download JSON</button>
+      </div>
+      <div id="copyNotice" class="q-note" style="margin-top: 8px; color: #166534; font-weight: 600;"></div>
+      <pre id="summaryOutput" class="summary-pre"></pre>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const form = document.getElementById('surveyForm');
+      const qualifiedBody = document.getElementById('qualifiedBody');
+      const terminateBanner = document.getElementById('terminateBanner');
+      const a2Box = document.getElementById('a2Box');
+      const f2Box = document.getElementById('f2Box');
+      const formError = document.getElementById('formError');
+      const progressFill = document.getElementById('progressFill');
+      const progressText = document.getElementById('progressText');
+      const completionView = document.getElementById('completionView');
+      const summaryOutput = document.getElementById('summaryOutput');
+      const waShareBtn = document.getElementById('waShareBtn');
+      const copyBtn = document.getElementById('copyBtn');
+      const downloadJsonBtn = document.getElementById('downloadJsonBtn');
+      const copyNotice = document.getElementById('copyNotice');
+
+      // Default today's date
+      const dateInput = document.getElementById('respDate');
+      if (dateInput && !dateInput.value) {
+        const now = new Date();
+        const yyyy = now.getFullYear();
+        const mm = String(now.getMonth() + 1).padStart(2, '0');
+        const dd = String(now.getDate()).padStart(2, '0');
+        dateInput.value = `${yyyy}-${mm}-${dd}`;
+      }
+
+      // Populate F3 NPS dropdowns
+      ['F3_almaha', 'F3_shell', 'F3_omanoil'].forEach(id => {
+        const sel = document.getElementById(id);
+        const placeholder = document.createElement('option');
+        placeholder.value = '';
+        placeholder.textContent = '-- Select --';
+        sel.appendChild(placeholder);
+        for (let i = 0; i <= 10; i++) {
+          const opt = document.createElement('option');
+          opt.value = String(i);
+          opt.textContent = i === 0 ? '0 - Definitely would not recommend' : i === 10 ? '10 - Definitely would recommend' : String(i);
+          sel.appendChild(opt);
+        }
+        const nu = document.createElement('option');
+        nu.value = 'not_used';
+        nu.textContent = 'I have not used this brand in the last 1 year';
+        sel.appendChild(nu);
+      });
+
+      // S1 Terminate toggle
+      function handleS1() {
+        const s1 = form.querySelector('input[name="S1"]:checked');
+        const terminated = s1 && s1.value === '3';
+        terminateBanner.classList.toggle('show', Boolean(terminated));
+        qualifiedBody.classList.toggle('disabled-section', Boolean(terminated));
+        qualifiedBody.querySelectorAll('input, select, textarea, button').forEach(el => {
+          el.disabled = Boolean(terminated);
+        });
+      }
+
+      // A1 -> A2 conditional
+      function handleA1() {
+        const a1 = form.querySelector('input[name="A1"]:checked');
+        const showA2 = a1 && a1.value === '1';
+        a2Box.classList.toggle('show', Boolean(showA2));
+        a2Box.querySelectorAll('input[name="A2"]').forEach(el => {
+          el.required = Boolean(showA2);
+          if (!showA2) el.checked = false;
+        });
+      }
+
+      // F1_5 -> F2 conditional
+      function handleF1_5() {
+        const f1_5 = form.querySelector('input[name="F1_5"]:checked');
+        const showF2 = f1_5 && (f1_5.value === '1' || f1_5.value === '2');
+        f2Box.classList.toggle('show', Boolean(showF2));
+        const f2Input = document.getElementById('F2');
+        f2Input.required = Boolean(showF2);
+        if (!showF2) f2Input.value = '';
+      }
+
+      // C1 sum live check
+      const c1Ids = ['C1_almaha', 'C1_omanoil', 'C1_shell'];
+      function updateC1() {
+        const sum = c1Ids.reduce((acc, id) => acc + (parseInt(document.getElementById(id).value, 10) || 0), 0);
+        const badge = document.getElementById('c1Badge');
+        if (sum === 5) {
+          badge.className = 'c1-total-pill c1-valid';
+          badge.textContent = 'Total: 5 / 5 ✓';
+        } else {
+          badge.className = 'c1-total-pill c1-invalid';
+          badge.textContent = `Total: ${sum} / 5 (must equal 5)`;
+        }
+        return sum;
+      }
+
+      // D8 mutual exclusivity with 4 (None)
+      const d8Boxes = Array.from(form.querySelectorAll('input[name="D8"]'));
+      d8Boxes.forEach(box => {
+        box.addEventListener('change', () => {
+          if (box.value === '4' && box.checked) {
+            d8Boxes.forEach(other => { if (other.value !== '4') other.checked = false; });
+          } else if (box.value !== '4' && box.checked) {
+            const noneBox = document.getElementById('d8None');
+            if (noneBox) noneBox.checked = false;
+          }
+        });
+      });
+
+      // E1 mutual exclusivity with 9 (None) per row
+      form.querySelectorAll('tr[data-e1-row]').forEach(row => {
+        const boxes = Array.from(row.querySelectorAll('input[type="checkbox"]'));
+        boxes.forEach(box => {
+          box.addEventListener('change', () => {
+            if (box.value === '9' && box.checked) {
+              boxes.forEach(other => { if (other.value !== '9') other.checked = false; });
+            } else if (box.value !== '9' && box.checked) {
+              boxes.forEach(other => { if (other.value === '9') other.checked = false; });
+            }
+          });
+        });
+      });
+
+      // Progress calculation
+      function updateProgress() {
+        const requiredGroups = ['S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'A1', 'A3', 'B3_1', 'B3_2', 'B4', 'B7', 'B8', 'D1_1', 'D1_2', 'D1_3', 'D1_4', 'D1_5', 'D1_6', 'D2', 'D3', 'D4', 'D5', 'F1_1', 'F1_2', 'F1_3', 'F1_4', 'F1_5'];
+        let done = 0;
+        let total = requiredGroups.length + 5; // + Name, Phone, B5, B6, C1=5, F3(3) -> approximate clean steps
+        requiredGroups.forEach(name => {
+          if (form.querySelector(`input[name="${name}"]:checked`)) done++;
+        });
+        if (document.getElementById('respName').value.trim()) done++;
+        if (document.getElementById('respPhone').value.trim()) done++;
+        if (document.getElementById('B5').value.trim()) done++;
+        if (document.getElementById('B6').value.trim()) done++;
+        if (updateC1() === 5) done++;
+        const pct = Math.min(100, Math.round((done / total) * 100));
+        progressFill.style.width = `${pct}%`;
+        progressText.textContent = `${pct}% Completed`;
+      }
+
+      form.addEventListener('change', () => {
+        handleS1();
+        handleA1();
+        handleF1_5();
+        updateProgress();
+      });
+      form.addEventListener('input', updateProgress);
+
+      handleS1();
+      handleA1();
+      handleF1_5();
+      updateProgress();
+
+      let lastPayload = null;
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        formError.classList.remove('show');
+        formError.textContent = '';
+
+        const s1 = form.querySelector('input[name="S1"]:checked');
+        if (s1 && s1.value === '3') {
+          formError.textContent = 'Interview terminated at S1 (fuel card / restriction).';
+          formError.classList.add('show');
+          return;
+        }
+
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          formError.textContent = 'Please complete all required (*) fields before submitting.';
+          formError.classList.add('show');
+          return;
+        }
+
+        if (updateC1() !== 5) {
+          formError.textContent = 'Question C1 (last 5 fuel purchases) must add up to exactly 5.';
+          formError.classList.add('show');
+          document.getElementById('C1_almaha').focus();
+          return;
+        }
+
+        // Check E1 rows have at least one selection
+        const e1Rows = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
+        for (const r of e1Rows) {
+          if (form.querySelectorAll(`input[name="E1_${r}"]:checked`).length === 0) {
+            formError.textContent = `Please select at least one option (or None) for Section E1 row ${r}.`;
+            formError.classList.add('show');
+            return;
+          }
+        }
+
+        const getRadio = (n) => {
+          const el = form.querySelector(`input[name="${n}"]:checked`);
+          return el ? el.value : null;
+        };
+        const getChecks = (n) => Array.from(form.querySelectorAll(`input[name="${n}"]:checked`)).map(el => el.value);
+
+        lastPayload = {
+          study: 'SIMPA Brand Health Tracking & Satisfaction Study – Oman (2026)',
+          interviewer: document.getElementById('interviewerName').value,
+          respondent: {
+            name: document.getElementById('respName').value.trim(),
+            phone: document.getElementById('respPhone').value.trim(),
+            place: document.getElementById('respPlace').value.trim(),
+            date: document.getElementById('respDate').value,
+          },
+          S1: getRadio('S1'), S2: getRadio('S2'), S3: getRadio('S3'), S4: getRadio('S4'), S5: getRadio('S5'), S6: getRadio('S6'),
+          A1: getRadio('A1'), A2: getRadio('A2'), A3: getRadio('A3'),
+          B1: [1, 2, 3, 4].map(i => document.getElementById(`B1_${i}`).value.trim()).filter(Boolean),
+          B2: [1, 2, 3, 4].map(i => document.getElementById(`B2_${i}`).value.trim()).filter(Boolean),
+          B3: { everywhere: getRadio('B3_1'), trust: getRadio('B3_2') },
+          B4: getRadio('B4'),
+          B5: document.getElementById('B5').value.trim(),
+          B6: document.getElementById('B6').value.trim(),
+          B7: getRadio('B7'),
+          B8: getRadio('B8'),
+          B9: {
+            almaha: document.getElementById('B9_1').value.trim(),
+            omanoil: document.getElementById('B9_2').value.trim(),
+            shell: document.getElementById('B9_3').value.trim(),
+          },
+          C1: {
+            almaha: parseInt(document.getElementById('C1_almaha').value, 10) || 0,
+            omanoil: parseInt(document.getElementById('C1_omanoil').value, 10) || 0,
+            shell: parseInt(document.getElementById('C1_shell').value, 10) || 0,
+          },
+          C2: getChecks('C2'),
+          D1: { r1: getRadio('D1_1'), r2: getRadio('D1_2'), r3: getRadio('D1_3'), r4: getRadio('D1_4'), r5: getRadio('D1_5'), r6: getRadio('D1_6') },
+          D2: getRadio('D2'), D3: getRadio('D3'), D4: getRadio('D4'), D5: getRadio('D5'),
+          D6: getChecks('D6'), D7: getChecks('D7'), D8: getChecks('D8'),
+          E1: Object.fromEntries(e1Rows.map(r => [r, getChecks(`E1_${r}`)])),
+          F1: { a1: getRadio('F1_1'), a2: getRadio('F1_2'), a3: getRadio('F1_3'), a4: getRadio('F1_4'), a5: getRadio('F1_5') },
+          F2: document.getElementById('F2').value.trim(),
+          F3: {
+            almaha: document.getElementById('F3_almaha').value,
+            shell: document.getElementById('F3_shell').value,
+            omanoil: document.getElementById('F3_omanoil').value,
+          },
+        };
+
+        const summaryLines = [
+          `SIMPA Fuel Survey (Salalah 2026)`,
+          `Name: ${lastPayload.respondent.name} | Tel: ${lastPayload.respondent.phone}`,
+          `Place: ${lastPayload.respondent.place} | Date: ${lastPayload.respondent.date}`,
+          `S1-S6: ${lastPayload.S1},${lastPayload.S2},${lastPayload.S3},${lastPayload.S4},${lastPayload.S5},${lastPayload.S6}`,
+          `A1-A3: ${lastPayload.A1}/${lastPayload.A2 || 'NA'}/${lastPayload.A3}`,
+          `B1: ${lastPayload.B1.join(', ')} | B2: ${lastPayload.B2.join(', ') || 'None'}`,
+          `B3: ${lastPayload.B3.everywhere}/${lastPayload.B3.trust} | B4:${lastPayload.B4} | B7:${lastPayload.B7} | B8:${lastPayload.B8}`,
+          `B5: ${lastPayload.B5}`,
+          `B6: ${lastPayload.B6}`,
+          `B9: AM=${lastPayload.B9.almaha || '-'} | OO=${lastPayload.B9.omanoil || '-'} | SH=${lastPayload.B9.shell || '-'}`,
+          `C1 (AM/OO/SH): ${lastPayload.C1.almaha}/${lastPayload.C1.omanoil}/${lastPayload.C1.shell}`,
+          `C2: [${lastPayload.C2.join(',')}]`,
+          `D1: ${Object.values(lastPayload.D1).join(',')} | D2:${lastPayload.D2} | D3-5:${lastPayload.D3},${lastPayload.D4},${lastPayload.D5}`,
+          `D6: [${lastPayload.D6.join(',')}] | D7: [${lastPayload.D7.join(',')}] | D8: [${lastPayload.D8.join(',')}]`,
+          `E1: ` + e1Rows.map(r => `${r}=[${lastPayload.E1[r].join(',')}]`).join(' '),
+          `F1: ${Object.values(lastPayload.F1).join(',')} | F2: ${lastPayload.F2 || 'Skipped'}`,
+          `F3 (AM/SH/OO): ${lastPayload.F3.almaha}/${lastPayload.F3.shell}/${lastPayload.F3.omanoil}`
+        ].join('\n');
+
+        summaryOutput.textContent = summaryLines;
+        waShareBtn.href = `https://wa.me/?text=${encodeURIComponent(summaryLines)}`;
+        form.style.display = 'none';
+        completionView.classList.add('show');
+        progressFill.style.width = '100%';
+        progressText.textContent = '100% Completed';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(summaryOutput.textContent);
+          copyNotice.textContent = 'Copied response summary to clipboard!';
+        } catch {
+          copyNotice.textContent = 'Select and copy the text box below.';
+        }
+      });
+
+      downloadJsonBtn.addEventListener('click', () => {
+        if (!lastPayload) return;
+        const blob = new Blob([JSON.stringify(lastPayload, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        const safeName = (lastPayload.respondent.name || 'respondent').replace(/[^a-z0-9_-]+/gi, '_');
+        a.href = url;
+        a.download = `SIMPA_Survey_${safeName}.json`;
+        a.click();
+        URL.revokeObjectURL(url);
+      });
+    })();
+  </script>
+</body>
+</html>
