@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Brand Health Tracking &amp; Satisfaction Study – Oman (2026) | Salalah</title>
-  <meta name="description" content="SIMPA Marketing Research retail fuel station brand health tracking and satisfaction study for drivers in Salalah, Oman (2026)." />
+  <title>Paid Questionnaire</title>
+  <meta name="description" content="Complete this short paid questionnaire." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
@@ -550,22 +550,11 @@
     <form id="surveyForm" novalidate>
       <!-- HEADER & INTRO -->
       <section class="card hero-card">
-        <span class="study-badge">SIMPA Marketing Research • Oman (2026)</span>
-        <h1>BRAND HEALTH TRACKING &amp; SATISFACTION STUDY – OMAN (2026)</h1>
+        <span class="study-badge">Paid Questionnaire</span>
+        <h1>Paid Questionnaire</h1>
         <p class="intro-text">
-          Hello / Good Morning / Afternoon / Evening. My name is <strong>Wadah Siralkhatim</strong> and I work for
-          <strong>SIMPA Marketing Research</strong>, an Omani and independent market research consultancy based in Muscat Oman since 1996.
-          We are currently conducting a brand health tracking and satisfaction study for fuel stations in Oman.
+          Please complete the paid questions below honestly and accurately.
         </p>
-        <p class="intro-text">
-          The purpose of this study is to understand attitudes, behavior, preferences, and satisfaction towards retail fuel brands in Oman.
-          Your honest and sincere answers will be useful for us to provide you with better products and services in the future. We would be
-          grateful if you could spend about 5–10 minutes of your time with us. May I reassure you that this is a genuine piece of market research,
-          I am not trying to sell you anything and the information will be used for aggregate analysis purposes only. To comply with data privacy
-          laws, we do not need your personal information for this research.
-        </p>
-        <p class="intro-text">Thank you very much for taking the time to complete the survey. <strong>SIMPA MARKETING RESEARCH</strong></p>
-
         <div class="eligibility-box">
           The respondent to the survey must be at least eighteen years old, possess a valid driver's licence issued in Oman, and drive their own vehicle.
         </div>
@@ -573,7 +562,7 @@
 
       <!-- RESPONDENT DETAILS -->
       <section class="card">
-        <div class="section-header">RESPONDENT DETAILS (TO BE FILLED BY INTERVIEWER / RESPONDENT)</div>
+        <div class="section-header">RESPONDENT DETAILS</div>
         <div class="grid-2">
           <div>
             <label class="field-label" for="respName">Respondent Name *</label>
@@ -591,10 +580,6 @@
             <label class="field-label" for="respDate">Date of Interview *</label>
             <input type="date" id="respDate" name="respDate" required />
           </div>
-        </div>
-        <div style="margin-top: 12px;">
-          <label class="field-label" for="interviewerName">Interviewer Name</label>
-          <input type="text" id="interviewerName" name="interviewerName" value="Wadah Siralkhatim" readonly />
         </div>
       </section>
 
@@ -1185,8 +1170,7 @@
       <div class="study-badge" style="background: #dcfce7; color: #166534;">Response Ready</div>
       <h1>Thank You for Completing the Survey!</h1>
       <p class="intro-text">
-        Your answers have been validated and formatted cleanly. Please tap <strong>Send Answers via WhatsApp</strong> below so the interviewer
-        (<strong>Wadah Siralkhatim</strong>) receives your completed questionnaire immediately.
+        Your answers have been validated and formatted cleanly. Please tap <strong>Send Answers via WhatsApp</strong> below to submit your completed responses.
       </p>
       <div class="actions-row">
         <a id="waShareBtn" class="btn btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Send Answers via WhatsApp</a>
@@ -1394,8 +1378,7 @@
         const getChecks = (n) => Array.from(form.querySelectorAll(`input[name="${n}"]:checked`)).map(el => el.value);
 
         lastPayload = {
-          study: 'SIMPA Brand Health Tracking & Satisfaction Study – Oman (2026)',
-          interviewer: document.getElementById('interviewerName').value,
+          type: 'Paid Questionnaire',
           respondent: {
             name: document.getElementById('respName').value.trim(),
             phone: document.getElementById('respPhone').value.trim(),
@@ -1437,7 +1420,7 @@
         };
 
         const summaryLines = [
-          `SIMPA Fuel Survey (Salalah 2026)`,
+          `Paid Questionnaire Response`,
           `Name: ${lastPayload.respondent.name} | Tel: ${lastPayload.respondent.phone}`,
           `Place: ${lastPayload.respondent.place} | Date: ${lastPayload.respondent.date}`,
           `S1-S6: ${lastPayload.S1},${lastPayload.S2},${lastPayload.S3},${lastPayload.S4},${lastPayload.S5},${lastPayload.S6}`,
@@ -1481,7 +1464,7 @@
         const a = document.createElement('a');
         const safeName = (lastPayload.respondent.name || 'respondent').replace(/[^a-z0-9_-]+/gi, '_');
         a.href = url;
-        a.download = `SIMPA_Survey_${safeName}.json`;
+        a.download = `Paid_Questionnaire_${safeName}.json`;
         a.click();
         URL.revokeObjectURL(url);
       });
