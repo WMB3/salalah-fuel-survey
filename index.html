@@ -576,10 +576,6 @@
             <label class="field-label" for="respPlace">Place of Interview *</label>
             <input type="text" id="respPlace" name="respPlace" value="Salalah" required />
           </div>
-          <div>
-            <label class="field-label" for="respDate">Date of Interview *</label>
-            <input type="date" id="respDate" name="respDate" required />
-          </div>
         </div>
       </section>
 
@@ -1199,16 +1195,6 @@
       const downloadJsonBtn = document.getElementById('downloadJsonBtn');
       const copyNotice = document.getElementById('copyNotice');
 
-      // Default today's date
-      const dateInput = document.getElementById('respDate');
-      if (dateInput && !dateInput.value) {
-        const now = new Date();
-        const yyyy = now.getFullYear();
-        const mm = String(now.getMonth() + 1).padStart(2, '0');
-        const dd = String(now.getDate()).padStart(2, '0');
-        dateInput.value = `${yyyy}-${mm}-${dd}`;
-      }
-
       // Populate F3 NPS dropdowns
       ['F3_almaha', 'F3_shell', 'F3_omanoil'].forEach(id => {
         const sel = document.getElementById(id);
@@ -1383,7 +1369,6 @@
             name: document.getElementById('respName').value.trim(),
             phone: document.getElementById('respPhone').value.trim(),
             place: document.getElementById('respPlace').value.trim(),
-            date: document.getElementById('respDate').value,
           },
           S1: getRadio('S1'), S2: getRadio('S2'), S3: getRadio('S3'), S4: getRadio('S4'), S5: getRadio('S5'), S6: getRadio('S6'),
           A1: getRadio('A1'), A2: getRadio('A2'), A3: getRadio('A3'),
@@ -1422,7 +1407,7 @@
         const summaryLines = [
           `Paid Questionnaire Response`,
           `Name: ${lastPayload.respondent.name} | Tel: ${lastPayload.respondent.phone}`,
-          `Place: ${lastPayload.respondent.place} | Date: ${lastPayload.respondent.date}`,
+          `Place: ${lastPayload.respondent.place}`,
           `S1-S6: ${lastPayload.S1},${lastPayload.S2},${lastPayload.S3},${lastPayload.S4},${lastPayload.S5},${lastPayload.S6}`,
           `A1-A3: ${lastPayload.A1}/${lastPayload.A2 || 'NA'}/${lastPayload.A3}`,
           `B1: ${lastPayload.B1.join(', ')} | B2: ${lastPayload.B2.join(', ') || 'None'}`,
